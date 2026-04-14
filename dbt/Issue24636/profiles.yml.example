@@ -1,0 +1,11 @@
+Issue24636:
+  outputs:
+    dev:
+      catalog: <your-catalog>
+      host: <your-host> 
+      http_path: <your-http-path> 
+      schema: <your-schema>
+      threads: 1
+      token: <your-token> 
+      type: databricks
+  target: dev
